@@ -256,7 +256,7 @@ window.PORTFOLIO_I18N.es = {
       link: "Ver el proyecto"
     },
     uvg: {
-      role: "Profesor auxiliar",
+      role: "Profesora auxiliar",
       org: "Universidad del Valle de Guatemala",
       dates: "Ene 2024 — Nov 2026",
       summary:
