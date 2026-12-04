@@ -260,7 +260,7 @@ window.PORTFOLIO_I18N.es = {
       org: "Universidad del Valle de Guatemala",
       dates: "Ene 2024 — Nov 2026",
       summary:
-        "Califiqué tareas y di retroalimentación con rúbrica a 30+ estudiantes por ciclo en Análisis Real, Algoritmos, Data Science y Álgebra Lineal Avanzada. Tutora de Precálculo en 2023."
+        "Califiqué tareas y di retroalimentación con rúbrica a 30+ estudiantes por ciclo en cursos como Análisis Real, Algoritmos, Data Science y Álgebra Lineal Avanzada. Tutora de Precálculo en 2023."
     }
   },
 
