@@ -114,10 +114,10 @@ window.PORTFOLIO_I18N.en = {
       team: "Team of 2",
       title: "Ojo QR: Phishing Detection for QR Codes",
       description:
-        "Web app that scans a QR code and explains in plain language whether it shows risk signals before you open it. It combines an engine of 44 explainable rules with a LightGBM model that runs on the phone (custom TreeSHAP in TypeScript), group-conditional conformal prediction to abstain when it can't decide, adversarial evaluation and weekly drift monitoring. I designed and built the whole system, from dataset to production.",
+        "Web app that scans a QR code and explains in plain language whether it shows risk signals before you open it. It combines 44 explainable rules with a LightGBM model that runs on the phone, group-conditional conformal prediction to abstain when it can't decide, adversarial evaluation and weekly drift monitoring. I designed and built the whole system, from dataset to production.",
       stats: [
         { value: "0.87%", label: "false positives on unseen popular sites" },
-        { value: "95.4%", label: "brand impersonations caught (2,496 synthetic)" },
+        { value: "95.4%", label: "brand spoofs caught (2,496 synthetic)" },
         { value: "717", label: "features computed on the phone" }
       ],
       demoLabel: "Live app",

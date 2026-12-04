@@ -114,7 +114,7 @@ window.PORTFOLIO_I18N.es = {
       team: "Equipo de 2",
       title: "Ojo QR: phishing en códigos QR",
       description:
-        "Web app que escanea un código QR y explica en lenguaje sencillo si tiene señales de riesgo antes de abrirlo. Combina un motor de 44 reglas explicables con un modelo LightGBM que corre en el teléfono (TreeSHAP propio en TypeScript), predicción conformal por grupo para abstenerse cuando no puede decidir, evaluación adversarial y monitoreo semanal de drift. Diseñé e implementé todo el sistema, del dataset a producción.",
+        "Web app que escanea un código QR y explica en lenguaje sencillo si tiene señales de riesgo antes de abrirlo. Combina 44 reglas explicables con un modelo LightGBM que corre en el teléfono, predicción conformal por grupo para abstenerse cuando no puede decidir, evaluación adversarial y monitoreo semanal de drift. Diseñé e implementé todo el sistema, del dataset a producción.",
       stats: [
         { value: "0.87%", label: "falsos positivos en sitios populares nunca vistos" },
         { value: "95.4%", label: "imitaciones de marca detectadas (2,496 sintéticas)" },
