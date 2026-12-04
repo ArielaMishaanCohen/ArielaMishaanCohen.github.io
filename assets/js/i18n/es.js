@@ -256,11 +256,11 @@ window.PORTFOLIO_I18N.es = {
       link: "Ver el proyecto"
     },
     uvg: {
-      role: "Auxiliar de cátedra",
+      role: "Profesor auxiliar",
       org: "Universidad del Valle de Guatemala",
-      dates: "Ene 2024 — Actualidad",
+      dates: "Ene 2024 — Nov 2026",
       summary:
-        "Califico tareas y doy retroalimentación con rúbrica a 30+ estudiantes por ciclo en Análisis Real, Algoritmos, Data Science y Álgebra Lineal Avanzada. Tutora de Precálculo en 2023."
+        "Califiqué tareas y di retroalimentación con rúbrica a 30+ estudiantes por ciclo en Análisis Real, Algoritmos, Data Science y Álgebra Lineal Avanzada. Tutora de Precálculo en 2023."
     }
   },
 
@@ -296,7 +296,6 @@ window.PORTFOLIO_I18N.es = {
     timeseries: "Pronóstico de series de tiempo (SARIMAX)",
     montecarlo: "Simulación Monte Carlo",
     nlp: "NLP",
-    recsys: "Sistemas de recomendación",
     cv: "Visión por computadora",
     kpi: "Diseño de KPIs",
     dashboards: "Tableros interactivos",

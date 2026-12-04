@@ -127,7 +127,7 @@ window.PORTFOLIO_DATA = {
 
   skills: {
     tools: ["Python", "R", "SQL", "Java", "LaTeX", "Git"],
-    ml: ["scikit-learn", "XGBoost", "PyTorch", "TensorFlow", "Hugging Face Transformers", "statsmodels", "regression", "PCA / clustering", "timeseries", "montecarlo", "nlp", "recsys", "cv"],
+    ml: ["scikit-learn", "XGBoost", "PyTorch", "TensorFlow", "Hugging Face Transformers", "statsmodels", "regression", "PCA / clustering", "timeseries", "montecarlo", "nlp", "cv"],
     bi: ["Tableau", "Power BI", "Looker Studio", "Streamlit", "Plotly", "kpi", "dashboards", "cleaning", "etl", "relational"]
   },
 

@@ -258,9 +258,9 @@ window.PORTFOLIO_I18N.en = {
     uvg: {
       role: "Teaching Assistant",
       org: "Universidad del Valle de Guatemala",
-      dates: "Jan 2024 — Present",
+      dates: "Jan 2024 — Nov 2026",
       summary:
-        "Grade assignments and give rubric-based feedback to 30+ students per term in Real Analysis, Algorithms, Data Science and Advanced Linear Algebra. Pre-Calculus tutor in 2023."
+        "Graded assignments and gave rubric-based feedback to 30+ students per term in Real Analysis, Algorithms, Data Science and Advanced Linear Algebra. Pre-Calculus tutor in 2023."
     }
   },
 
@@ -296,7 +296,6 @@ window.PORTFOLIO_I18N.en = {
     timeseries: "Time-series forecasting (SARIMAX)",
     montecarlo: "Monte Carlo simulation",
     nlp: "NLP",
-    recsys: "Recommender systems",
     cv: "Computer vision",
     kpi: "KPI design",
     dashboards: "Interactive dashboards",
